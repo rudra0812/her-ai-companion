@@ -2,6 +2,8 @@
 
 A React and TypeScript companion prototype exploring how a person can return to a familiar conversation, choose how to interact and revisit earlier messages.
 
+![A conversation across visits](docs/overview.svg)
+
 ## A fictional interaction
 
 > **First visit** — “Help me think through a weekend photography project.”  
